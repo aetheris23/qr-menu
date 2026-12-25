@@ -29,7 +29,7 @@ class Router
             if (!empty($r['o']['role']) && Auth::role() !== $r['o']['role']) {
     flash('error', 'Halaman tersebut khusus pemilik usaha.');
     redirect(Auth::isKasir() ? 'kasir' : 'dashboard');
-}
+}   
             if ($method === 'POST') Csrf::verify();
             [$class, $action] = explode('@', $r['h']);
             (new ('App\\Controllers\\' . $class))->$action();
