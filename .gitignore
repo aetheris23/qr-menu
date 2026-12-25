@@ -1,0 +1,32 @@
+# ===== Rahasia & konfigurasi lokal =====
+.env
+.env.*
+!.env.example
+
+# ===== Data runtime (dibuat otomatis oleh aplikasi) =====
+/storage/*
+!/storage/.gitkeep
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# ===== Log =====
+*.log
+
+# ===== Dependencies & tools (bila nanti ditambah) =====
+/vendor/
+composer.phar
+composer.lock
+phpunit.xml
+.phpunit.result.cache
+
+# ===== File diagnostik sementara =====
+public/cek-kasir.php
+
+# ===== OS & editor =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
