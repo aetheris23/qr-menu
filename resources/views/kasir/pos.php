@@ -61,7 +61,7 @@ function filterPos(){
   });
 }
 function toggleCart(){ document.querySelector('.cart-panel').classList.toggle('open'); }
-function add(id){ cart[id]=(cart[id]||0)+1; render(); }
+function add(id){ cart[id]=(cart[id]||0)+1; render(); document.querySelector('.cart-panel').classList.add('open'); }
 function ch(id,d){ cart[id]=(cart[id]||0)+d; if(cart[id]<=0) delete cart[id]; render(); }
 function rp(n){ return 'Rp'+Number(n).toLocaleString('id-ID'); }
 function totalNow(){ let t=0; for(const id in cart) t+=menuData[id].harga*cart[id]; return t; }

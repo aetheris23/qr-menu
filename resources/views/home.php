@@ -31,7 +31,7 @@
       <a href="#cara" class="btn btn-outline-putih btn-lg px-4">Cara Kerja</a></div>
     <div class="mt-4 small opacity-75">✅ Tanpa kartu kredit ✅ Mulai Rp15.000/bulan ✅ Batal kapan saja</div>
   </div>
-  <div class="col-lg-6 d-none d-lg-block"><div class="phone"><div class="phone-screen">
+  <div class="col-lg-6 d-none d-md-block"><div class="phone phone-sm"><div class="phone-screen">
     <div class="phone-header"><div class="fw-bold">Warung Bu Sari 🍛</div><small class="opacity-75">Scan • Pilih • Pesan</small></div>
     <div class="phone-item"><div class="thumb">🍛</div><div><h6>Nasi Goreng Spesial</h6><small>Rp15.000</small></div></div>
     <div class="phone-item"><div class="thumb">🍗</div><div><h6>Ayam Geprek + Nasi</h6><small>Rp18.000</small></div></div>

@@ -8,6 +8,8 @@ a{text-decoration:none}img{max-width:100%}.min-w-0{min-width:0}
 .btn-putih{background:#fff;color:var(--brand);font-weight:600}.btn-putih:hover{background:#eef2ff;color:var(--brand)}
 .btn-outline-putih{border:1.5px solid rgba(255,255,255,.6);color:#fff}.btn-outline-putih:hover{background:rgba(255,255,255,.15);color:#fff}
 .phone{width:280px;margin:0 auto;background:#111827;border-radius:36px;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.phone-sm{transform:scale(.85);transform-origin:top center}
+@media(max-width:767.98px){.phone-sm{transform:scale(.7);margin-bottom:-40px}.hero .d-flex.gap-3 .btn{width:100%}}
 .phone-screen{background:#fff7ed;border-radius:26px;overflow:hidden}
 .phone-header{background:linear-gradient(135deg,#b45309,#f59e0b);color:#fff;padding:16px;text-align:center}
 .phone-item{display:flex;gap:10px;background:#fff;margin:10px;border-radius:12px;padding:10px;align-items:center;box-shadow:0 1px 4px rgba(0,0,0,.08)}
@@ -145,9 +147,9 @@ body.app-body{background:#f1f5f9;margin:0}
 .cart-line{display:flex;align-items:center;gap:.5rem;padding:.4rem 0;border-bottom:1px dashed #e2e8f0;font-size:.85rem}
 .qty-btn{width:26px;height:26px;border-radius:.5rem;border:1px solid #e2e8f0;background:#fff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
 @media(max-width:991.98px){
-  .cart-panel{position:fixed;left:0;right:0;bottom:0;z-index:1050;border-radius:1.2rem 1.2rem 0 0;box-shadow:0 -10px 30px rgba(15,23,42,.25);max-height:80vh}
-  .cart-body{display:none;overflow:auto}
-  .cart-panel.open .cart-body{display:block}
+  .cart-panel{position:fixed;left:0;right:0;bottom:0;z-index:1050;border-radius:1.2rem 1.2rem 0 0;box-shadow:0 -10px 30px rgba(15,23,42,.25);max-height:45vh}
+  .cart-body{display:none!important;overflow:auto;max-height:35vh}
+  .cart-panel.open .cart-body{display:block!important}
 }
 .struk{width:300px;margin:0 auto;font-family:'Courier New',monospace;font-size:12px;background:#fff;padding:16px;border:1px dashed #94a3b8}
 .struk hr{border-top:1px dashed #333;margin:6px 0}
@@ -162,6 +164,13 @@ body.app-body{background:#f1f5f9;margin:0}
    RESPONSIVE MASTER PATCH v2 — semua halaman, semua breakpoint
    ========================================================= */
 html{-webkit-text-size-adjust:100%}
+/* Fluid typography */
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.2rem,2.5vw,1.5rem)}
+.lead{font-size:clamp(.95rem,2vw,1.15rem)}
+.display-5{font-size:clamp(1.75rem,4.5vw,3rem)}
+.display-6{font-size:clamp(1.5rem,3.5vw,2rem)}
 body{overflow-x:hidden}
 img{max-width:100%}
 .d-flex > *{min-width:0}
@@ -220,3 +229,81 @@ img{max-width:100%}
   .app-sidebar{height:auto;min-height:100vh}
   .cart-panel{max-height:90vh}
 }
+
+/* =========================================================
+   RESPONSIVE MASTER PATCH v3 — tablet & phone (semua halaman)
+   ========================================================= */
+/* Tablet portrait (768-991px) */
+@media (min-width:768px) and (max-width:991.98px){
+  .content{padding:1rem 1.1rem}
+  .hero-dash{padding:1.25rem}
+  .stat-num{font-size:1.45rem}
+  .hero-art{font-size:3.6rem}
+  .topbar-title{font-size:.98rem}
+  .card-body{padding:1rem}
+  .btn{font-size:.9rem}
+  .table{font-size:.88rem}
+}
+/* Tablet kecil / phablet (576-767px) */
+@media (min-width:576px) and (max-width:767.98px){
+  .app-sidebar{width:240px}
+  .hero-dash h2{font-size:1.4rem}
+  .hero-art{font-size:3.2rem}
+  .stat-num{font-size:1.3rem}
+  .tile{font-size:.8rem}
+  .menu-card img,.foto-ph{height:120px}
+  .topbar-title{font-size:.95rem}
+}
+/* HP (<=575px): forms, modals, tables wrap */
+@media (max-width:575.98px){
+  .modal-dialog{margin:.5rem}
+  .modal-content{border-radius:.9rem}
+  .btn-group,.btn-toolbar{flex-wrap:wrap;gap:.25rem}
+  .input-group{flex-wrap:wrap}
+  .input-group > .form-control,.input-group > .form-select{flex:1 1 100%}
+  .d-flex.justify-content-between{flex-wrap:wrap;gap:.5rem}
+  .card-header,.card-footer{padding:.75rem 1rem}
+  .list-group-item{padding:.65rem .85rem}
+  .hero-dash .hero-chip{font-size:.7rem}
+  .hero-dash .btn{width:100%;margin-top:.35rem}
+  .qr-frame{padding:.5rem}
+  .qr-frame img{max-width:180px}
+  .menu-tools .chips-wrap{gap:6px}
+  .chip{font-size:.78rem;padding:.3rem .75rem}
+  .menu-card img,.foto-ph{height:110px}
+  .price-card{margin-bottom:1rem}
+  .auth-page{padding:16px 12px}
+}
+/* HP kecil (<=400px) */
+@media (max-width:400px){
+  .topbar{padding:.45rem .6rem}
+  .topbar-title{font-size:.85rem}
+  .topbar-sub{display:none}
+  .btn-icon{width:32px;height:32px}
+  .avatar-toko{width:30px;height:30px}
+  .content{padding:.7rem}
+  .stat-card{padding:.7rem}
+  .stat-ico{width:36px;height:36px;font-size:1rem}
+  .stat-lbl{font-size:.72rem}
+  .tile{padding:.6rem .25rem;font-size:.72rem}
+  .tile i{font-size:1.1rem}
+  .menu-card img,.foto-ph{height:95px}
+  .hero-dash{padding:.9rem}
+  .hero-dash h2{font-size:1.1rem}
+  .hero-art{font-size:2.6rem}
+  .phone{width:240px}
+}
+/* Tablet landscape (992-1199px) */
+@media (min-width:992px) and (max-width:1199.98px){
+  .app-sidebar{width:244px}
+  .content{padding:1.3rem 1.5rem}
+  .stat-num{font-size:1.5rem}
+}
+/* Layar lebar (>=1200px) */
+@media (min-width:1200px){
+  .content{padding:1.8rem 2rem}
+}
+/* Utility: prevent overflow on flex children */
+.flex-wrap-mobile{flex-wrap:wrap}
+@media (max-width:767.98px){ .hide-mobile{display:none!important} }
+@media (min-width:768px){ .show-mobile{display:none!important} }
